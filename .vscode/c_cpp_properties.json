@@ -1,0 +1,39 @@
+{
+    "configurations": [
+        {
+            "name": "RK3568",
+            "compilerPath": "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/prebuilts/gcc/linux-x86/aarch64/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu/bin/aarch64-linux-gnu-gcc",
+            "intelliSenseMode": "linux-gcc-arm64",
+            "cStandard": "gnu11",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/include",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/include/uapi",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/include/generated",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/include/generated/uapi",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/arch/arm64/include",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/arch/arm64/include/uapi",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/arch/arm64/include/generated",
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/arch/arm64/include/generated/uapi"
+            ],
+            "defines": [
+                "__KERNEL__",
+                "MODULE",
+                "CONFIG_ARM64",
+                "__linux__",
+                "linux"
+            ],
+            "forcedInclude": [
+                "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel/include/linux/kconfig.h"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "/home/zzj/linux/rk3658/img/rk3568_linux_sdk/kernel"
+                ],
+                "limitSymbolsToIncludedHeaders": false
+            }
+        }
+    ],
+    "version": 4
+}
